@@ -305,19 +305,21 @@ body {
 }
 
 .media {
-  width: min(100%, 520px);
-  height: min(34vh, 300px);
+  width: 100%;
+  height: min(68vh, 760px);
   border-radius: 16px;
-  overflow: hidden;
+  overflow-x: auto;
   display: flex;
-  gap: 8px;
+  scroll-snap-type: x mandatory;
+  background: #000;
 }
 
 .media img {
-  flex: 1;
-  min-width: 0;
+  flex: 0 0 100%;
+  width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  scroll-snap-align: center;
 }
 
 .placeholder {
@@ -341,7 +343,7 @@ body {
 }
 
 .champion .media {
-  height: min(40vh, 340px);
+  height: min(70vh, 800px);
 }
 
 @keyframes fade-in {
@@ -358,6 +360,10 @@ body {
 @media (max-width: 700px) {
   .arena {
     grid-template-columns: 1fr;
+  }
+
+  .media {
+    height: min(42vh, 420px);
   }
 
   .half:first-child {
