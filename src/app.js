@@ -2,12 +2,20 @@ import { recommend } from "./matcher.js";
 import { createTournament } from "./tournament.js";
 
 const TOURNAMENT_SIZE = 8;
-const RESULT_SIZE = 3;
+const ADVANCE_DELAY_MS = 280;
 
-const form = document.querySelector("#survey");
-const resultSection = document.querySelector("#result");
-const tournamentSection = document.querySelector("#tournament");
-const statusLine = document.querySelector("#status");
+const root = document.querySelector("#app");
+
+const state = {
+  questions: [],
+  models: [],
+  view: "question",
+  step: 0,
+  answers: {},
+  candidates: [],
+  tournament: null,
+  advancing: false,
+};
 
 async function loadJson(path) {
   const response = await fetch(path);
@@ -17,162 +25,265 @@ async function loadJson(path) {
   return response.json();
 }
 
-function renderQuestions(questions) {
-  for (const question of questions) {
-    const fieldset = document.createElement("fieldset");
-    const legend = document.createElement("legend");
-    legend.textContent = question.text;
-    fieldset.append(legend);
-
-    question.options.forEach((option, index) => {
-      const label = document.createElement("label");
-      const input = document.createElement("input");
-      input.type = "radio";
-      input.name = question.id;
-      input.value = String(index);
-      label.append(input, ` ${option.label}`);
-      fieldset.append(label);
-    });
-
-    form.append(fieldset);
+function createNode(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) {
+    node.className = className;
   }
-
-  const submit = document.createElement("button");
-  submit.type = "submit";
-  submit.textContent = "Подобрать";
-  form.append(submit);
+  if (text !== undefined) {
+    node.textContent = text;
+  }
+  return node;
 }
 
-function collectAnswers(questions) {
-  const answers = {};
-  for (const question of questions) {
-    const checked = form.querySelector(`input[name="${question.id}"]:checked`);
-    if (!checked) {
-      return null;
-    }
-    answers[question.id] = question.options[Number(checked.value)].value;
-  }
-  return answers;
+function createButton(label, variant, onClick) {
+  const button = createNode("button", `btn ${variant}`, label);
+  button.type = "button";
+  button.addEventListener("click", onClick);
+  return button;
 }
 
 function formatModelTitle(model) {
   return `${model.brand} ${model.model} ${model.generation} (${model.years})`;
 }
 
-function renderItem({ model, reasons }) {
-  const item = document.createElement("li");
+function formatPrice(model) {
+  return `${model.price_rub.min.toLocaleString("ru-RU")}–${model.price_rub.max.toLocaleString("ru-RU")} ₽`;
+}
 
-  const title = document.createElement("h3");
-  title.textContent = formatModelTitle(model);
+function renderShell(content, progress) {
+  const header = createNode("header", "topbar");
+  header.append(createNode("span", "brand", "Подбор машины"));
 
-  const price = document.createElement("p");
-  price.textContent = `Цена: ${model.price_rub.min.toLocaleString("ru-RU")}–${model.price_rub.max.toLocaleString("ru-RU")} ₽`;
+  if (progress !== null) {
+    const track = createNode("div", "progress");
+    const fill = createNode("div", "progress-fill");
+    fill.style.width = `${Math.round(progress * 100)}%`;
+    track.append(fill);
+    header.append(track);
+  }
 
-  const fuel = document.createElement("p");
-  fuel.textContent = `Расход: ${model.fuel_l_per_100km.city} л в городе, ${model.fuel_l_per_100km.highway} л на трассе`;
+  root.replaceChildren(header, content);
+}
 
-  const reasonList = document.createElement("ul");
+function choose(questionId, value) {
+  if (state.advancing) {
+    return;
+  }
+  state.answers[questionId] = value;
+  state.advancing = true;
+  render();
+
+  setTimeout(() => {
+    state.advancing = false;
+    if (state.step < state.questions.length - 1) {
+      state.step += 1;
+      render();
+    } else {
+      finishSurvey();
+    }
+  }, ADVANCE_DELAY_MS);
+}
+
+function goBack() {
+  if (state.advancing || state.step === 0) {
+    return;
+  }
+  state.step -= 1;
+  render();
+}
+
+function finishSurvey() {
+  state.candidates = recommend(state.models, state.answers, TOURNAMENT_SIZE);
+  state.view = "results";
+  render();
+}
+
+function editAnswers() {
+  state.view = "question";
+  state.step = state.questions.length - 1;
+  render();
+}
+
+function restart() {
+  state.view = "question";
+  state.step = 0;
+  state.answers = {};
+  state.candidates = [];
+  state.tournament = null;
+  render();
+}
+
+function showResults() {
+  state.view = "results";
+  render();
+}
+
+function startTournament() {
+  state.tournament = createTournament(state.candidates);
+  state.view = "tournament";
+  render();
+}
+
+function renderQuestion() {
+  const question = state.questions[state.step];
+  const total = state.questions.length;
+  const screen = createNode("section", "screen");
+
+  screen.append(createNode("p", "counter", `Вопрос ${state.step + 1} из ${total}`));
+  screen.append(createNode("h1", "question-title", question.text));
+
+  const options = createNode("div", "options");
+  for (const option of question.options) {
+    const button = createButton(option.label, "option", () => choose(question.id, option.value));
+    if (state.answers[question.id] === option.value) {
+      button.classList.add("selected");
+    }
+    options.append(button);
+  }
+  screen.append(options);
+
+  if (state.step > 0) {
+    const back = createButton("← Назад", "ghost back", goBack);
+    screen.append(back);
+  }
+
+  renderShell(screen, state.step / total);
+}
+
+function renderChips(reasons) {
+  const list = createNode("ul", "chips");
   for (const reason of reasons) {
-    const reasonItem = document.createElement("li");
-    reasonItem.textContent = reason;
-    reasonList.append(reasonItem);
+    list.append(createNode("li", "chip", reason));
   }
-
-  const issues = document.createElement("p");
-  issues.textContent = `Типичные проблемы: ${model.typical_issues.join(", ")}`;
-
-  item.append(title, price, fuel, reasonList, issues);
-  return item;
+  return list;
 }
 
-function renderTournamentButton(candidates, answers) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.textContent = "Турнир по внешке";
-  button.addEventListener("click", () => {
-    tournamentSection.hidden = false;
-    startTournament(candidates, answers);
-  });
-  return button;
+function renderCandidateCard({ model, reasons }, rank) {
+  const card = createNode("li", "card");
+  card.append(
+    createNode("span", "rank", `#${rank}`),
+    createNode("h2", "card-title", formatModelTitle(model)),
+    createNode("p", "price", formatPrice(model)),
+    createNode(
+      "p",
+      "meta",
+      `Расход: ${model.fuel_l_per_100km.city} л в городе, ${model.fuel_l_per_100km.highway} л на трассе, клиренс ${model.ground_clearance_mm} мм`,
+    ),
+    renderChips(reasons),
+    createNode("p", "issues", `Типичные проблемы: ${model.typical_issues.join(", ")}`),
+  );
+  return card;
 }
 
-function renderResults(recommendations, candidates, answers) {
-  resultSection.replaceChildren();
-  resultSection.hidden = false;
+function renderResults() {
+  const screen = createNode("section", "screen");
+  screen.append(createNode("h1", "question-title", "Твой шортлист"));
 
-  const heading = document.createElement("h2");
-  heading.textContent = "Подходящие модели";
-  resultSection.append(heading);
-
-  if (recommendations.length === 0) {
-    const empty = document.createElement("p");
-    empty.textContent = "Ничего не подошло под такие ограничения. Попробуй поднять бюджет или смягчить фильтры.";
-    resultSection.append(empty);
-    return;
+  if (state.candidates.length === 0) {
+    screen.append(
+      createNode("p", "lead", "Ничего не подошло под такие ограничения. Попробуй поднять бюджет или смягчить фильтры."),
+    );
+  } else {
+    const list = createNode("ol", "cards");
+    state.candidates.forEach((candidate, index) => {
+      list.append(renderCandidateCard(candidate, index + 1));
+    });
+    screen.append(list);
   }
 
-  const list = document.createElement("ol");
-  for (const recommendation of recommendations.slice(0, RESULT_SIZE)) {
-    list.append(renderItem(recommendation));
+  const actions = createNode("div", "actions");
+  if (state.candidates.length >= 2) {
+    actions.append(createButton("Турнир по внешке", "primary", startTournament));
   }
-  resultSection.append(list);
+  actions.append(createButton("Изменить ответы", "ghost", editAnswers));
+  actions.append(createButton("Начать заново", "ghost", restart));
+  screen.append(actions);
 
-  if (candidates.length >= 2) {
-    resultSection.append(renderTournamentButton(candidates, answers));
-  }
+  renderShell(screen, null);
 }
 
-function renderSide(item, side, onPick) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "side";
-  button.addEventListener("click", () => onPick(side));
+function renderMedia(model) {
+  if (model.photos.length === 0) {
+    const placeholder = createNode("div", "media placeholder");
+    placeholder.append(
+      createNode("span", "placeholder-brand", model.brand),
+      createNode("span", "placeholder-text", "фото скоро"),
+    );
+    return placeholder;
+  }
 
-  for (const photo of item.model.photos) {
-    const image = document.createElement("img");
+  const gallery = createNode("div", "media");
+  for (const photo of model.photos) {
+    const image = createNode("img");
     image.src = photo;
-    image.alt = formatModelTitle(item.model);
+    image.alt = formatModelTitle(model);
     image.loading = "lazy";
-    button.append(image);
+    gallery.append(image);
   }
-
-  const caption = document.createElement("p");
-  caption.textContent = formatModelTitle(item.model);
-  button.append(caption);
-
-  return button;
+  return gallery;
 }
 
-function renderTournamentStep(tournament, candidates, answers) {
-  tournamentSection.replaceChildren();
+function renderHalf(item, side) {
+  const half = createNode("button", "half");
+  half.type = "button";
+  half.append(renderMedia(item.model), createNode("h2", "half-title", formatModelTitle(item.model)));
+  half.addEventListener("click", () => {
+    state.tournament.pick(side);
+    render();
+  });
+  return half;
+}
 
-  const heading = document.createElement("h2");
-  const champion = tournament.champion();
+function renderChampion(item) {
+  const screen = createNode("section", "champion");
+  screen.append(
+    createNode("p", "counter", "Победитель по внешке"),
+    renderMedia(item.model),
+    createNode("h2", "question-title", formatModelTitle(item.model)),
+    createNode("p", "price", formatPrice(item.model)),
+  );
 
+  const actions = createNode("div", "actions");
+  actions.append(
+    createButton("К результатам", "primary", showResults),
+    createButton("Начать заново", "ghost", restart),
+  );
+  screen.append(actions);
+  root.replaceChildren(screen);
+}
+
+function renderTournament() {
+  const champion = state.tournament.champion();
   if (champion !== null) {
-    heading.textContent = "Победитель по внешке";
-    tournamentSection.append(heading, renderItem(champion));
-    tournamentSection.append(renderTournamentButton(candidates, answers));
+    renderChampion(champion);
     return;
   }
 
-  heading.textContent = "Какая машина нравится больше? Нажми на её половину экрана.";
-  tournamentSection.append(heading);
+  const [left, right] = state.tournament.currentPair();
+  const screen = createNode("section", "tournament");
 
-  const [left, right] = tournament.currentPair();
-  const arena = document.createElement("div");
-  arena.className = "arena";
-  const onPick = (side) => {
-    tournament.pick(side);
-    renderTournamentStep(tournament, candidates, answers);
-  };
-  arena.append(renderSide(left, 0, onPick), renderSide(right, 1, onPick));
-  tournamentSection.append(arena);
+  const top = createNode("div", "tournament-top");
+  top.append(
+    createNode("p", "tournament-hint", "Какая машина нравится больше? Нажми на её половину"),
+    createButton("К результатам", "ghost small", showResults),
+  );
+
+  const arena = createNode("div", "arena");
+  arena.append(renderHalf(left, 0), renderHalf(right, 1));
+
+  screen.append(top, arena);
+  root.replaceChildren(screen);
 }
 
-function startTournament(candidates, answers) {
-  const tournament = createTournament(candidates);
-  renderTournamentStep(tournament, candidates, answers);
+function render() {
+  if (state.view === "question") {
+    renderQuestion();
+  } else if (state.view === "results") {
+    renderResults();
+  } else {
+    renderTournament();
+  }
 }
 
 async function start() {
@@ -181,25 +292,11 @@ async function start() {
       loadJson("data/questions.json"),
       loadJson("data/models.json"),
     ]);
-    const { questions } = questionsData;
-    const { models } = modelsData;
-
-    renderQuestions(questions);
-
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const answers = collectAnswers(questions);
-      if (answers === null) {
-        statusLine.textContent = "Ответь на все вопросы.";
-        return;
-      }
-      statusLine.textContent = "";
-      tournamentSection.hidden = true;
-      const candidates = recommend(models, answers, TOURNAMENT_SIZE);
-      renderResults(candidates, candidates, answers);
-    });
+    state.questions = questionsData.questions;
+    state.models = modelsData.models;
+    render();
   } catch (error) {
-    statusLine.textContent = error.message;
+    root.replaceChildren(createNode("p", "error", error.message));
   }
 }
 
