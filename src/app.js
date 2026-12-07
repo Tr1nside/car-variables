@@ -66,13 +66,13 @@ function renderShell(content, progress) {
   root.replaceChildren(header, content);
 }
 
-function choose(questionId, value) {
+function choose(questionId, value, button) {
   if (state.advancing) {
     return;
   }
   state.answers[questionId] = value;
   state.advancing = true;
-  render();
+  button.classList.add("selected");
 
   setTimeout(() => {
     state.advancing = false;
@@ -135,7 +135,7 @@ function renderQuestion() {
 
   const options = createNode("div", "options");
   for (const option of question.options) {
-    const button = createButton(option.label, "option", () => choose(question.id, option.value));
+    const button = createButton(option.label, "option", () => choose(question.id, option.value, button));
     if (state.answers[question.id] === option.value) {
       button.classList.add("selected");
     }
