@@ -71,6 +71,20 @@ test("бездорожье требует клиренс от 170 мм", () => {
   assert.equal(passesHardFilters(cheapCity, { road: "rough" }), true);
 });
 
+test("неизвестные значения не отсекают модель по расходу и отсекают на бездорожье", () => {
+  const unknown = {
+    ...cheapCity,
+    fuel_l_per_100km: { city: null, highway: null },
+    ground_clearance_mm: null,
+    suspension_comfort: null,
+    parts_availability: null,
+    reliability: null,
+  };
+  assert.equal(passesHardFilters(unknown, { fuel: 7 }), true);
+  assert.equal(passesHardFilters(unknown, { road: "offroad" }), false);
+  assert.deepEqual(scoreModel(unknown, { road: "rough", priority: "parts" }), { score: 0, reasons: [] });
+});
+
 test("пустые ответы не ограничивают выдачу", () => {
   assert.equal(passesHardFilters(roomyHighway, {}), true);
 });

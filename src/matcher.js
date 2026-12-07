@@ -27,7 +27,8 @@ export function passesHardFilters(model, answers) {
     }
   }
 
-  if (answers.fuel !== undefined && model.fuel_l_per_100km.city > answers.fuel) {
+  const city = model.fuel_l_per_100km.city;
+  if (answers.fuel !== undefined && city !== null && city > answers.fuel) {
     return false;
   }
 
@@ -35,8 +36,11 @@ export function passesHardFilters(model, answers) {
     return false;
   }
 
-  if (answers.road === "offroad" && model.ground_clearance_mm < OFFROAD_MIN_CLEARANCE_MM) {
-    return false;
+  if (answers.road === "offroad") {
+    const clearance = model.ground_clearance_mm;
+    if (clearance === null || clearance < OFFROAD_MIN_CLEARANCE_MM) {
+      return false;
+    }
   }
 
   return true;
@@ -56,8 +60,14 @@ export function scoreModel(model, answers) {
   }
 
   if (answers.road === "rough" || answers.road === "offroad") {
-    score += model.suspension_comfort + model.ground_clearance_mm / 50;
-    reasons.push(`клиренс ${model.ground_clearance_mm} мм, подвеска ${model.suspension_comfort} из 5 по мягкости`);
+    if (model.suspension_comfort !== null) {
+      score += model.suspension_comfort;
+      reasons.push(`подвеска ${model.suspension_comfort} из 5 по мягкости`);
+    }
+    if (model.ground_clearance_mm !== null) {
+      score += model.ground_clearance_mm / 50;
+      reasons.push(`клиренс ${model.ground_clearance_mm} мм`);
+    }
   }
 
   if (answers.purpose === "family" && model.usage.includes("family")) {
@@ -70,12 +80,12 @@ export function scoreModel(model, answers) {
     reasons.push("подходит для первой машины");
   }
 
-  if (answers.priority === "reliability") {
+  if (answers.priority === "reliability" && model.reliability !== null) {
     score += model.reliability;
     reasons.push(`надёжность ${model.reliability} из 5`);
   }
 
-  if (answers.priority === "parts") {
+  if (answers.priority === "parts" && model.parts_availability !== null) {
     score += model.parts_availability;
     reasons.push(`запчасти: доступность ${model.parts_availability} из 5`);
   }

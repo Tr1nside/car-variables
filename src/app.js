@@ -44,11 +44,17 @@ function createButton(label, variant, onClick) {
 }
 
 function formatModelTitle(model) {
-  return `${model.brand} ${model.model} ${model.generation} (${model.years})`;
+  return `${model.brand} ${model.model}, ${model.generation}`;
 }
 
-function formatPrice(model) {
-  return `${model.price_rub.min.toLocaleString("ru-RU")}–${model.price_rub.max.toLocaleString("ru-RU")} ₽`;
+function formatValue(value) {
+  return value === null ? "—" : String(value);
+}
+
+function formatPrice({ price_rub: { min, max } }) {
+  const from = min.toLocaleString("ru-RU");
+  const to = max.toLocaleString("ru-RU");
+  return min === max ? `${from} ₽` : `${from}–${to} ₽`;
 }
 
 function renderShell(content, progress) {
@@ -168,10 +174,10 @@ function renderCandidateCard({ model, reasons }, rank) {
     createNode(
       "p",
       "meta",
-      `Расход: ${model.fuel_l_per_100km.city} л в городе, ${model.fuel_l_per_100km.highway} л на трассе, клиренс ${model.ground_clearance_mm} мм`,
+      `Расход: ${formatValue(model.fuel_l_per_100km.city)} л в городе, ${formatValue(model.fuel_l_per_100km.highway)} л на трассе, клиренс ${formatValue(model.ground_clearance_mm)} мм`,
     ),
     renderChips(reasons),
-    createNode("p", "issues", `Типичные проблемы: ${model.typical_issues.join(", ")}`),
+    createNode("p", "issues", `Типичные проблемы: ${model.typical_issues.join(", ") || "нет данных"}`),
   );
   return card;
 }

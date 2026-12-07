@@ -1,231 +1,1818 @@
 {
   "_meta": {
     "status": "draft",
-    "note": "Черновые ориентировочные значения, заполнены вручную без проверки по объявлениям. Перед публикацией заменить реальными данными. Фото не хранятся в репозитории: положить в data/photos/<id>/ локально и указать пути в photos.",
-    "data_as_of": "2026-12",
+    "note": "Конвертировано из car-comparison-FastBuild/data/models. Данные черновые. Расход, клиренс, мягкость подвески и доступность запчастей не заполнены (null). Место в списке для fuel_l_per_100km.city/highway, ground_clearance_mm, suspension_comfort, parts_availability пустое.",
+    "data_as_of": "2026-12-07",
     "currency": "RUB",
     "fuel_unit": "l/100km"
   },
   "models": [
     {
-      "id": "toyota-corolla-axio-e160",
-      "brand": "Toyota",
-      "model": "Corolla Axio",
-      "generation": "E160",
-      "years": "2012-2019",
-      "body": "sedan",
+      "id": "chevrolet-aveo-2002-2008",
+      "brand": "Chevrolet",
+      "model": "Aveo",
+      "generation": "T200 (2002–2008)",
+      "years": "2002-2008",
+      "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT", "manual"],
-      "price_rub": { "min": 380000, "max": 600000 },
-      "fuel_l_per_100km": { "city": 7.5, "highway": 5.2 },
-      "ground_clearance_mm": 140,
-      "suspension_comfort": 4,
-      "parts_availability": 5,
-      "reliability": 5,
-      "typical_issues": ["подвеска (сайлентблоки)", "тормозные шланги"],
-      "usage": ["city", "mixed", "family"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 309440,
+        "max": 309440
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Обрыв ремня ГРМ с загибом клапанов",
+        "Коррозия арок и порогов",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "honda-fit-gd",
+      "id": "chevrolet-aveo-2006-2011",
+      "brand": "Chevrolet",
+      "model": "Aveo",
+      "generation": "T250 (2006–2011)",
+      "years": "2006-2011",
+      "body": "hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 360000,
+        "max": 360000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Обрыв ремня ГРМ с загибом клапанов",
+        "Коррозия арок и порогов",
+        "Отказы датчиков и электрики"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "chevrolet-lanos-1997-2008",
+      "brand": "Chevrolet",
+      "model": "Lanos",
+      "generation": "T100 (1997–2008)",
+      "years": "1997-2008",
+      "body": "hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 136500,
+        "max": 136500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.8,
+      "typical_issues": [
+        "Обрыв ремня ГРМ с загибом клапанов",
+        "Коррозия арок и порогов",
+        "Слабые шаровые опоры и стойки стабилизатора"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "daewoo-nexia-1995-2008",
+      "brand": "Daewoo",
+      "model": "Nexia",
+      "generation": "N100 (1995–2008)",
+      "years": "1995-2008",
+      "body": "hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 90000,
+        "max": 90000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.8,
+      "typical_issues": [
+        "Коррозия кузова и днища",
+        "Течи сальников и прокладок двигателя",
+        "Износ элементов подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "daewoo-nexia-2008-2016",
+      "brand": "Daewoo",
+      "model": "Nexia",
+      "generation": "N150 (2008–2016)",
+      "years": "2008-2016",
+      "body": "sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 145000,
+        "max": 145000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.8,
+      "typical_issues": [
+        "Коррозия кузова",
+        "Отказы датчиков и электрики"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "honda-civic-1991-1995",
+      "brand": "Honda",
+      "model": "Civic",
+      "generation": "EG (1991–1995)",
+      "years": "1991-1995",
+      "body": "coupe, hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 310000,
+        "max": 310000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия задних арок и порогов",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "honda-civic-1995-2000",
+      "brand": "Honda",
+      "model": "Civic",
+      "generation": "EK (1995–2000)",
+      "years": "1995-2000",
+      "body": "coupe, hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "CVT"
+      ],
+      "price_rub": {
+        "min": 290000,
+        "max": 290000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Коррозия задних арок и порогов",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "honda-fit-2001-2007",
       "brand": "Honda",
       "model": "Fit",
-      "generation": "GD",
+      "generation": "GD (2001–2007)",
       "years": "2001-2007",
       "body": "hatchback",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT", "manual", "automatic"],
-      "price_rub": { "min": 200000, "max": 320000 },
-      "fuel_l_per_100km": { "city": 7.0, "highway": 5.0 },
-      "ground_clearance_mm": 140,
-      "suspension_comfort": 3,
-      "parts_availability": 4,
-      "reliability": 4,
-      "typical_issues": ["коррозия порогов", "стойки стабилизатора"],
-      "usage": ["city", "mixed"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "CVT"
+      ],
+      "price_rub": {
+        "min": 360000,
+        "max": 360000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Износ вариатора (CVT)",
+        "Коррозия задних арок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "mazda-demio-dy",
-      "brand": "Mazda",
-      "model": "Demio",
-      "generation": "DY",
-      "years": "2002-2007",
-      "body": "hatchback",
+      "id": "hyundai-accent-1999-2005",
+      "brand": "Hyundai",
+      "model": "Accent",
+      "generation": "LC (1999–2005)",
+      "years": "1999-2005",
+      "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["automatic", "manual"],
-      "price_rub": { "min": 200000, "max": 300000 },
-      "fuel_l_per_100km": { "city": 8.0, "highway": 5.5 },
-      "ground_clearance_mm": 145,
-      "suspension_comfort": 3,
-      "parts_availability": 4,
-      "reliability": 4,
-      "typical_issues": ["коррозия", "датчики АКПП"],
-      "usage": ["city"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 249999,
+        "max": 249999
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Обрыв ремня ГРМ с загибом клапанов",
+        "Коррозия арок и порогов",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "toyota-vitz-xp90",
-      "brand": "Toyota",
-      "model": "Vitz",
-      "generation": "XP90",
-      "years": "2005-2010",
-      "body": "hatchback",
+      "id": "hyundai-accent-2006-2011",
+      "brand": "Hyundai",
+      "model": "Accent",
+      "generation": "MC (2006–2011)",
+      "years": "2006-2011",
+      "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT", "automatic"],
-      "price_rub": { "min": 220000, "max": 340000 },
-      "fuel_l_per_100km": { "city": 6.5, "highway": 4.8 },
-      "ground_clearance_mm": 135,
-      "suspension_comfort": 4,
-      "parts_availability": 5,
-      "reliability": 5,
-      "typical_issues": ["ремень ГРМ по регламенту", "подвеска"],
-      "usage": ["city"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "CVT",
+        "automatic",
+        "robot"
+      ],
+      "price_rub": {
+        "min": 322000,
+        "max": 322000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Коррозия арок и порогов",
+        "Отказы датчиков и электрики",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "nissan-note-e11",
-      "brand": "Nissan",
-      "model": "Note",
-      "generation": "E11",
-      "years": "2005-2012",
-      "body": "hatchback",
+      "id": "kia-spectra-2000-2004",
+      "brand": "Kia",
+      "model": "Spectra",
+      "generation": "Spectra I (2000–2004)",
+      "years": "2000-2004",
+      "body": "hatchback, liftback, sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT", "automatic"],
-      "price_rub": { "min": 230000, "max": 350000 },
-      "fuel_l_per_100km": { "city": 7.5, "highway": 5.5 },
-      "ground_clearance_mm": 150,
-      "suspension_comfort": 4,
-      "parts_availability": 4,
-      "reliability": 4,
-      "typical_issues": ["вариатор (CVT)", "коррозия"],
-      "usage": ["city", "mixed", "family"],
-      "first_car_friendly": true,
-      "photos": [],
-      "source": "draft"
-    },
-    {
-      "id": "toyota-prius-zvw30",
-      "brand": "Toyota",
-      "model": "Prius",
-      "generation": "ZVW30",
-      "years": "2009-2015",
-      "body": "hatchback",
-      "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT"],
-      "price_rub": { "min": 450000, "max": 600000 },
-      "fuel_l_per_100km": { "city": 4.5, "highway": 4.8 },
-      "ground_clearance_mm": 150,
-      "suspension_comfort": 4,
-      "parts_availability": 4,
-      "reliability": 4,
-      "typical_issues": ["аккумулятор гибрида", "подвеска"],
-      "usage": ["city", "mixed", "family"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 197500,
+        "max": 197500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Коррозия арок и порогов",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": false,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "subaru-impreza-gh",
-      "brand": "Subaru",
-      "model": "Impreza",
-      "generation": "GH",
-      "years": "2007-2011",
-      "body": "hatchback",
-      "drive": "AWD",
-      "seats": 5,
-      "transmissions": ["manual", "automatic"],
-      "price_rub": { "min": 350000, "max": 500000 },
-      "fuel_l_per_100km": { "city": 11.0, "highway": 7.0 },
-      "ground_clearance_mm": 190,
-      "suspension_comfort": 3,
-      "parts_availability": 3,
-      "reliability": 3,
-      "typical_issues": ["расход масла", "коррозия порогов"],
-      "usage": ["mixed", "highway"],
+      "id": "kia-spectra-2004-2011",
+      "brand": "Kia",
+      "model": "Spectra",
+      "generation": "Spectra II (2004–2011)",
+      "years": "2004-2011",
+      "body": "hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 329000,
+        "max": 329000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия арок и порогов",
+        "Износ подвески",
+        "Отказы датчиков"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": false,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "mitsubishi-lancer-x",
+      "id": "lada-2105-1980-2010",
+      "brand": "Lada",
+      "model": "2105",
+      "generation": "2105 (1980–2010)",
+      "years": "1980-2010",
+      "body": "sedan",
+      "drive": "RWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 105500,
+        "max": 105500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.9,
+      "typical_issues": [
+        "Сквозная коррозия кузова",
+        "Износ двигателя и расход масла",
+        "Отказы электрики"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2107-1982-2012",
+      "brand": "Lada",
+      "model": "2107",
+      "generation": "2107 (1982–2012)",
+      "years": "1982-2012",
+      "body": "sedan",
+      "drive": "RWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 180000,
+        "max": 180000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Сквозная коррозия кузова",
+        "Износ двигателя и расход масла",
+        "Отказы электрики"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2109-1987-2004",
+      "brand": "Lada",
+      "model": "2109",
+      "generation": "2109 Samara (1987–2004)",
+      "years": "1987-2004",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 117500,
+        "max": 117500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.8,
+      "typical_issues": [
+        "Сквозная коррозия кузова",
+        "Износ двигателя и расход масла",
+        "Отказы электрики"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2110-1996-2009",
+      "brand": "Lada",
+      "model": "2110",
+      "generation": "2110 (1996–2009)",
+      "years": "1996-2009",
+      "body": "sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 110000,
+        "max": 110000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.9,
+      "typical_issues": [
+        "Коррозия кузова и порогов",
+        "Отказы электрики",
+        "Стуки и износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2112-1998-2008",
+      "brand": "Lada",
+      "model": "2112",
+      "generation": "2112 (1998–2008)",
+      "years": "1998-2008",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 144500,
+        "max": 144500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия кузова и порогов",
+        "Отказы электрики",
+        "Стуки и износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2114-2001-2013",
+      "brand": "Lada",
+      "model": "2114",
+      "generation": "2114 Samara-2 (2001–2013)",
+      "years": "2001-2013",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 190000,
+        "max": 190000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия кузова и порогов",
+        "Отказы электрики",
+        "Стуки и износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-2115-1997-2012",
+      "brand": "Lada",
+      "model": "2115",
+      "generation": "2115 Samara-2 (1997–2012)",
+      "years": "1997-2012",
+      "body": "sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 155000,
+        "max": 155000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия кузова и порогов",
+        "Отказы электрики",
+        "Стуки и износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-kalina-2004-2013",
+      "brand": "Lada",
+      "model": "Kalina",
+      "generation": "Kalina (2004–2013)",
+      "years": "2004-2013",
+      "body": "hatchback, sedan, wagon",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "robot"
+      ],
+      "price_rub": {
+        "min": 207500,
+        "max": 207500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Отказы электроники и датчиков",
+        "Коррозия порогов и арок",
+        "Стуки и износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "lada-priora-2007-2018",
+      "brand": "Lada",
+      "model": "Priora",
+      "generation": "Priora (2007–2018)",
+      "years": "2007-2018",
+      "body": "hatchback, sedan, wagon",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "robot"
+      ],
+      "price_rub": {
+        "min": 282500,
+        "max": 282500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Отказы электроники и датчиков",
+        "Коррозия порогов и арок",
+        "Стуки в подвеске"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "mitsubishi-lancer-1992-1995",
       "brand": "Mitsubishi",
       "model": "Lancer",
-      "generation": "X",
-      "years": "2007-2017",
-      "body": "sedan",
+      "generation": "CE (1992–1995)",
+      "years": "1992-1995",
+      "body": "hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 100000,
+        "max": 100000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "mitsubishi-lancer-1995-2000",
+      "brand": "Mitsubishi",
+      "model": "Lancer",
+      "generation": "CK (1995–2000)",
+      "years": "1995-2000",
+      "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["CVT", "manual", "automatic"],
-      "price_rub": { "min": 280000, "max": 420000 },
-      "fuel_l_per_100km": { "city": 8.5, "highway": 6.0 },
-      "ground_clearance_mm": 145,
-      "suspension_comfort": 3,
-      "parts_availability": 3,
-      "reliability": 3,
-      "typical_issues": ["вариатор (CVT)", "подвеска"],
-      "usage": ["mixed", "family"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 190000,
+        "max": 190000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "mitsubishi-lancer-2000-2007",
+      "brand": "Mitsubishi",
+      "model": "Lancer",
+      "generation": "CS (2000–2007)",
+      "years": "2000-2007",
+      "body": "hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "CVT",
+        "robot"
+      ],
+      "price_rub": {
+        "min": 365000,
+        "max": 365000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Износ вариатора (CVT)",
+        "Коррозия нижней части кузова",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "mitsubishi-mirage-1991-1995",
+      "brand": "Mitsubishi",
+      "model": "Mirage",
+      "generation": "Mirage (1991–1995)",
+      "years": "1991-1995",
+      "body": "coupe, hatchback, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 100000,
+        "max": 100000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.7,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "mitsubishi-mirage-1995-2000",
+      "brand": "Mitsubishi",
+      "model": "Mirage",
+      "generation": "Mirage (1995–2000)",
+      "years": "1995-2000",
+      "body": "coupe, hatchback, sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 170000,
+        "max": 170000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "nissan-note-2005-2012",
+      "brand": "Nissan",
+      "model": "Note",
+      "generation": "E11 (2005–2012)",
+      "years": "2005-2012",
+      "body": "hatchback",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "CVT",
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 557500,
+        "max": 557500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Износ вариатора и АКПП",
+        "Коррозия нижней части кузова",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": false,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "mazda-axela-bk",
-      "brand": "Mazda",
-      "model": "Axela",
-      "generation": "BK",
-      "years": "2003-2009",
+      "id": "nissan-pulsar-1990-1995",
+      "brand": "Nissan",
+      "model": "Pulsar",
+      "generation": "N13/N14 (1990–1995)",
+      "years": "1990-1995",
+      "body": "hatchback, liftback, sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 115000,
+        "max": 115000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.7,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "nissan-pulsar-1995-2000",
+      "brand": "Nissan",
+      "model": "Pulsar",
+      "generation": "N15 (1995–2000)",
+      "years": "1995-2000",
+      "body": "hatchback, sedan, wagon",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 135000,
+        "max": 135000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.9,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "nissan-sunny-1990-1994",
+      "brand": "Nissan",
+      "model": "Sunny",
+      "generation": "B13 (1990–1994)",
+      "years": "1990-1994",
+      "body": "hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 100000,
+        "max": 100000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 3.9,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "nissan-sunny-1995-2000",
+      "brand": "Nissan",
+      "model": "Sunny",
+      "generation": "B14 (1995–2000)",
+      "years": "1995-2000",
       "body": "sedan",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["automatic", "manual"],
-      "price_rub": { "min": 250000, "max": 380000 },
-      "fuel_l_per_100km": { "city": 9.0, "highway": 6.2 },
-      "ground_clearance_mm": 140,
-      "suspension_comfort": 3,
-      "parts_availability": 4,
-      "reliability": 4,
-      "typical_issues": ["коррозия", "датчики"],
-      "usage": ["mixed", "family"],
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "CVT"
+      ],
+      "price_rub": {
+        "min": 184500,
+        "max": 184500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
     },
     {
-      "id": "toyota-ractis-ncp120",
-      "brand": "Toyota",
-      "model": "Ractis",
-      "generation": "NCP120",
-      "years": "2010-2019",
-      "body": "minivan",
+      "id": "nissan-wingroad-1999-2005",
+      "brand": "Nissan",
+      "model": "Wingroad",
+      "generation": "Y11 (1999–2005)",
+      "years": "1999-2005",
+      "body": "wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "CVT"
+      ],
+      "price_rub": {
+        "min": 224500,
+        "max": 224500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ двигателя и расход масла",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "nissan-wingroad-2005-2012",
+      "brand": "Nissan",
+      "model": "Wingroad",
+      "generation": "Y12 (2005–2012)",
+      "years": "2005-2012",
+      "body": "wagon",
       "drive": "FWD",
-      "seats": 5,
-      "transmissions": ["automatic", "CVT"],
-      "price_rub": { "min": 350000, "max": 500000 },
-      "fuel_l_per_100km": { "city": 8.0, "highway": 6.0 },
-      "ground_clearance_mm": 165,
-      "suspension_comfort": 4,
-      "parts_availability": 5,
-      "reliability": 5,
-      "typical_issues": ["подвеска", "тормозные колодки"],
-      "usage": ["city", "family"],
+      "seats": null,
+      "transmissions": [
+        "automatic",
+        "CVT"
+      ],
+      "price_rub": {
+        "min": 475000,
+        "max": 475000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Износ вариатора (CVT)",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "renault-logan-2004-2009",
+      "brand": "Renault",
+      "model": "Logan",
+      "generation": "Logan I (2004–2009)",
+      "years": "2004-2009",
+      "body": "pickup, sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 282500,
+        "max": 282500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.0,
+      "typical_issues": [
+        "Коррозия задних арок и порогов",
+        "Ресурс ремня ГРМ",
+        "Износ рулевых тяг и опор"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
       "first_car_friendly": true,
       "photos": [],
-      "source": "draft"
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "renault-logan-2009-2014",
+      "brand": "Renault",
+      "model": "Logan",
+      "generation": "Logan I рестайлинг (2009–2014)",
+      "years": "2009-2014",
+      "body": "sedan, wagon",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "robot",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 420000,
+        "max": 420000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия кузова",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-allion-2001-2007",
+      "brand": "Toyota",
+      "model": "Allion",
+      "generation": "T240 (2001–2007)",
+      "years": "2001-2007",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "CVT",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 610000,
+        "max": 610000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.5,
+      "typical_issues": [
+        "Расход масла на двигателях ZZ",
+        "Коррозия нижней части кузова",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-carina-1992-1996",
+      "brand": "Toyota",
+      "model": "Carina",
+      "generation": "T190 (1992–1996)",
+      "years": "1992-1996",
+      "body": "sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 205000,
+        "max": 205000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-carina-1996-2002",
+      "brand": "Toyota",
+      "model": "Carina",
+      "generation": "T210 (1996–2002)",
+      "years": "1996-2002",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 345000,
+        "max": 345000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corolla-fielder-2000-2006",
+      "brand": "Toyota",
+      "model": "Corolla Fielder",
+      "generation": "E120 (2000–2006)",
+      "years": "2000-2006",
+      "body": "wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "CVT",
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 450000,
+        "max": 450000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Расход масла на двигателях ZZ",
+        "Износ подвески",
+        "Коррозия нижней части кузова"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corolla-runx-2001-2006",
+      "brand": "Toyota",
+      "model": "Corolla Runx",
+      "generation": "E120 (2001–2006)",
+      "years": "2001-2006",
+      "body": "hatchback",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "automatic",
+        "manual"
+      ],
+      "price_rub": {
+        "min": 510000,
+        "max": 510000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.4,
+      "typical_issues": [
+        "Расход масла на двигателях ZZ",
+        "Износ подвески",
+        "Коррозия нижней части кузова"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corolla-1991-1995",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "generation": "E100 (1991–1995)",
+      "years": "1991-1995",
+      "body": "hatchback, liftback, sedan, wagon",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 172500,
+        "max": 172500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.1,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corolla-1995-2000",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "generation": "E110 (1995–2000)",
+      "years": "1995-2000",
+      "body": "hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 267500,
+        "max": 267500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corolla-2000-2006",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "generation": "E120 (2000–2006)",
+      "years": "2000-2006",
+      "body": "hatchback, sedan, wagon",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic",
+        "robot"
+      ],
+      "price_rub": {
+        "min": 499500,
+        "max": 499500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.4,
+      "typical_issues": [
+        "Расход масла на двигателях ZZ",
+        "Износ подвески",
+        "Коррозия нижней части кузова"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corona-1992-1996",
+      "brand": "Toyota",
+      "model": "Corona",
+      "generation": "ST190 (1992–1996)",
+      "years": "1992-1996",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 210000,
+        "max": 210000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corona-1996-2001",
+      "brand": "Toyota",
+      "model": "Corona",
+      "generation": "ST210 (1996–2001)",
+      "years": "1996-2001",
+      "body": "sedan",
+      "drive": "FWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 331500,
+        "max": 331500
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": null,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-premio-2001-2007",
+      "brand": "Toyota",
+      "model": "Premio",
+      "generation": "T240 (2001–2007)",
+      "years": "2001-2007",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "CVT",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 655000,
+        "max": 655000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.5,
+      "typical_issues": [
+        "Расход масла на двигателях ZZ",
+        "Коррозия нижней части кузова",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-vista-1994-1998",
+      "brand": "Toyota",
+      "model": "Vista",
+      "generation": "SV30 (1994–1998)",
+      "years": "1994-1998",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "manual",
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 280000,
+        "max": 280000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.2,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-vista-1998-2003",
+      "brand": "Toyota",
+      "model": "Vista",
+      "generation": "SV40 (1998–2003)",
+      "years": "1998-2003",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": null,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 447000,
+        "max": 447000
+      },
+      "fuel_l_per_100km": {
+        "city": null,
+        "highway": null
+      },
+      "ground_clearance_mm": null,
+      "suspension_comfort": null,
+      "parts_availability": null,
+      "reliability": 4.3,
+      "typical_issues": [
+        "Коррозия порогов и арок",
+        "Течи сальников и прокладок",
+        "Износ подвески"
+      ],
+      "usage": [
+        "city",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [],
+      "source": "car-comparison-FastBuild"
     }
   ]
 }
