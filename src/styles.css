@@ -319,7 +319,6 @@ body {
   display: flex;
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
-  background: #000;
 }
 
 .media img {
