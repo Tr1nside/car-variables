@@ -1,7 +1,7 @@
 {
   "_meta": {
     "status": "draft",
-    "note": "Конвертировано из car-comparison-FastBuild/data/models. Данные черновые. Расход, клиренс, мягкость подвески и доступность запчастей не заполнены (null). Место в списке для fuel_l_per_100km.city/highway, ground_clearance_mm, suspension_comfort, parts_availability пустое.",
+    "note": "Конвертировано из car-comparison-FastBuild/data/models. Данные черновые. Расход — середина диапазона из таблицы. Запчасти, мягкость и клиренс заполнены по таблице, надёжность и типичные проблемы — из исходника.",
     "data_as_of": "2026-12-07",
     "currency": "RUB",
     "fuel_unit": "l/100km"
@@ -15,7 +15,7 @@
       "years": "2002-2008",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -25,12 +25,12 @@
         "max": 309440
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 5.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
       "reliability": 4.1,
       "typical_issues": [
         "Обрыв ремня ГРМ с загибом клапанов",
@@ -53,7 +53,7 @@
       "years": "2006-2011",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -63,12 +63,12 @@
         "max": 360000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 5.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
       "reliability": 4.2,
       "typical_issues": [
         "Обрыв ремня ГРМ с загибом клапанов",
@@ -91,7 +91,7 @@
       "years": "1997-2008",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -100,12 +100,12 @@
         "max": 136500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 6.5
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
       "reliability": 3.8,
       "typical_issues": [
         "Обрыв ремня ГРМ с загибом клапанов",
@@ -127,7 +127,7 @@
       "years": "1995-2008",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -136,12 +136,12 @@
         "max": 90000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.5,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 158,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
       "reliability": 3.8,
       "typical_issues": [
         "Коррозия кузова и днища",
@@ -163,7 +163,7 @@
       "years": "2008-2016",
       "body": "sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -172,12 +172,12 @@
         "max": 145000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.5,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 158,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
       "reliability": 3.8,
       "typical_issues": [
         "Коррозия кузова",
@@ -198,7 +198,7 @@
       "years": "1991-1995",
       "body": "coupe, hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -208,12 +208,12 @@
         "max": 310000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 2,
+      "parts_availability": 2,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия задних арок и порогов",
@@ -235,7 +235,7 @@
       "years": "1995-2000",
       "body": "coupe, hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -246,12 +246,12 @@
         "max": 290000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 2,
+      "parts_availability": 3,
       "reliability": 4.3,
       "typical_issues": [
         "Коррозия задних арок и порогов",
@@ -273,7 +273,7 @@
       "years": "2001-2007",
       "body": "hatchback",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -284,12 +284,12 @@
         "max": 360000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 7,
+        "highway": 5.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 2,
+      "parts_availability": 3,
       "reliability": 4.3,
       "typical_issues": [
         "Износ вариатора (CVT)",
@@ -312,7 +312,7 @@
       "years": "1999-2005",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -322,12 +322,12 @@
         "max": 249999
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 170,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
       "reliability": 4.2,
       "typical_issues": [
         "Обрыв ремня ГРМ с загибом клапанов",
@@ -350,7 +350,7 @@
       "years": "2006-2011",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "CVT",
@@ -362,12 +362,12 @@
         "max": 322000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
       "reliability": 4.3,
       "typical_issues": [
         "Коррозия арок и порогов",
@@ -390,7 +390,7 @@
       "years": "2000-2004",
       "body": "hatchback, liftback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -400,12 +400,12 @@
         "max": 197500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 6.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
       "reliability": 4.2,
       "typical_issues": [
         "Коррозия арок и порогов",
@@ -428,7 +428,7 @@
       "years": "2004-2011",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -438,12 +438,12 @@
         "max": 329000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 6.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия арок и порогов",
@@ -466,7 +466,7 @@
       "years": "1980-2010",
       "body": "sedan",
       "drive": "RWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -475,12 +475,12 @@
         "max": 105500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 7.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 170,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
       "reliability": 3.9,
       "typical_issues": [
         "Сквозная коррозия кузова",
@@ -502,7 +502,7 @@
       "years": "1982-2012",
       "body": "sedan",
       "drive": "RWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -511,13 +511,13 @@
         "max": 180000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 7.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 170,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
+      "reliability": 4,
       "typical_issues": [
         "Сквозная коррозия кузова",
         "Износ двигателя и расход масла",
@@ -538,7 +538,7 @@
       "years": "1987-2004",
       "body": "hatchback",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -547,12 +547,12 @@
         "max": 117500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 2,
+      "parts_availability": 5,
       "reliability": 3.8,
       "typical_issues": [
         "Сквозная коррозия кузова",
@@ -574,7 +574,7 @@
       "years": "1996-2009",
       "body": "sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -583,12 +583,12 @@
         "max": 110000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
       "reliability": 3.9,
       "typical_issues": [
         "Коррозия кузова и порогов",
@@ -611,7 +611,7 @@
       "years": "1998-2008",
       "body": "hatchback",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -620,13 +620,13 @@
         "max": 144500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия кузова и порогов",
         "Отказы электрики",
@@ -648,7 +648,7 @@
       "years": "2001-2013",
       "body": "hatchback",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -657,12 +657,12 @@
         "max": 190000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.5,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 2,
+      "parts_availability": 5,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия кузова и порогов",
@@ -684,7 +684,7 @@
       "years": "1997-2012",
       "body": "sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -693,13 +693,13 @@
         "max": 155000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.5,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 2,
+      "parts_availability": 5,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия кузова и порогов",
         "Отказы электрики",
@@ -720,7 +720,7 @@
       "years": "2004-2013",
       "body": "hatchback, sedan, wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -731,12 +731,12 @@
         "max": 207500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 186,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
       "reliability": 4.1,
       "typical_issues": [
         "Отказы электроники и датчиков",
@@ -759,7 +759,7 @@
       "years": "2007-2018",
       "body": "hatchback, sedan, wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "robot"
@@ -769,12 +769,12 @@
         "max": 282500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
       "reliability": 4.2,
       "typical_issues": [
         "Отказы электроники и датчиков",
@@ -797,7 +797,7 @@
       "years": "1992-1995",
       "body": "hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -807,12 +807,12 @@
         "max": 100000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 2,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -835,7 +835,7 @@
       "years": "1995-2000",
       "body": "hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -845,12 +845,12 @@
         "max": 190000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 3,
       "reliability": 4.2,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -873,7 +873,7 @@
       "years": "2000-2007",
       "body": "hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -885,12 +885,12 @@
         "max": 365000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.8,
+        "highway": 6.5
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
       "reliability": 4.3,
       "typical_issues": [
         "Износ вариатора (CVT)",
@@ -913,7 +913,7 @@
       "years": "1991-1995",
       "body": "coupe, hatchback, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -923,12 +923,12 @@
         "max": 100000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.5,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 2,
       "reliability": 3.7,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -950,7 +950,7 @@
       "years": "1995-2000",
       "body": "coupe, hatchback, sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -960,13 +960,13 @@
         "max": 170000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.5,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 2,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия порогов и арок",
         "Износ двигателя и расход масла",
@@ -987,7 +987,7 @@
       "years": "2005-2012",
       "body": "hatchback",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "CVT",
         "manual",
@@ -998,12 +998,12 @@
         "max": 557500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8,
+        "highway": 5.6
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
       "reliability": 4.3,
       "typical_issues": [
         "Износ вариатора и АКПП",
@@ -1026,7 +1026,7 @@
       "years": "1990-1995",
       "body": "hatchback, liftback, sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1036,12 +1036,12 @@
         "max": 115000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 2,
       "reliability": 3.7,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1063,7 +1063,7 @@
       "years": "1995-2000",
       "body": "hatchback, sedan, wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1073,12 +1073,12 @@
         "max": 135000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 3,
       "reliability": 3.9,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1100,7 +1100,7 @@
       "years": "1990-1994",
       "body": "hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1110,12 +1110,12 @@
         "max": 100000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 2,
       "reliability": 3.9,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1137,7 +1137,7 @@
       "years": "1995-2000",
       "body": "sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -1148,13 +1148,13 @@
         "max": 184500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 3,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия порогов и арок",
         "Износ двигателя и расход масла",
@@ -1175,7 +1175,7 @@
       "years": "1999-2005",
       "body": "wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -1186,13 +1186,13 @@
         "max": 224500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.5,
+        "highway": 6.6
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 3,
+      "parts_availability": 3,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия порогов и арок",
         "Износ двигателя и расход масла",
@@ -1214,7 +1214,7 @@
       "years": "2005-2012",
       "body": "wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "automatic",
         "CVT"
@@ -1224,12 +1224,12 @@
         "max": 475000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.5,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 3,
       "reliability": 4.3,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1252,7 +1252,7 @@
       "years": "2004-2009",
       "body": "pickup, sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual"
       ],
@@ -1261,13 +1261,13 @@
         "max": 282500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
-      "reliability": 4.0,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 5,
+      "parts_availability": 5,
+      "reliability": 4,
       "typical_issues": [
         "Коррозия задних арок и порогов",
         "Ресурс ремня ГРМ",
@@ -1289,7 +1289,7 @@
       "years": "2009-2014",
       "body": "sedan, wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "robot",
@@ -1300,12 +1300,12 @@
         "max": 420000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.2
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 5,
+      "parts_availability": 5,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия кузова",
@@ -1327,7 +1327,7 @@
       "years": "2001-2007",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "CVT",
         "automatic"
@@ -1337,12 +1337,12 @@
         "max": 610000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.5,
       "typical_issues": [
         "Расход масла на двигателях ZZ",
@@ -1365,7 +1365,7 @@
       "years": "1992-1996",
       "body": "sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1375,12 +1375,12 @@
         "max": 205000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.8,
+        "highway": 6.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1403,7 +1403,7 @@
       "years": "1996-2002",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1413,12 +1413,12 @@
         "max": 345000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.5,
+        "highway": 6.6
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.3,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1441,7 +1441,7 @@
       "years": "2000-2006",
       "body": "wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "CVT",
         "manual",
@@ -1452,12 +1452,12 @@
         "max": 450000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
       "reliability": 4.3,
       "typical_issues": [
         "Расход масла на двигателях ZZ",
@@ -1480,7 +1480,7 @@
       "years": "2001-2006",
       "body": "hatchback",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "automatic",
         "manual"
@@ -1490,12 +1490,12 @@
         "max": 510000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
       "reliability": 4.4,
       "typical_issues": [
         "Расход масла на двигателях ZZ",
@@ -1518,7 +1518,7 @@
       "years": "1991-1995",
       "body": "hatchback, liftback, sedan, wagon",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1528,12 +1528,12 @@
         "max": 172500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.1,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1556,7 +1556,7 @@
       "years": "1995-2000",
       "body": "hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1566,12 +1566,12 @@
         "max": 267500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.2,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1594,7 +1594,7 @@
       "years": "2000-2006",
       "body": "hatchback, sedan, wagon",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic",
@@ -1605,12 +1605,12 @@
         "max": 499500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 8.8,
+        "highway": 6.3
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
       "reliability": 4.4,
       "typical_issues": [
         "Расход масла на двигателях ZZ",
@@ -1633,7 +1633,7 @@
       "years": "1992-1996",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1643,12 +1643,12 @@
         "max": 210000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10,
+        "highway": 7
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.2,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1671,7 +1671,7 @@
       "years": "1996-2001",
       "body": "sedan",
       "drive": "FWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1681,12 +1681,12 @@
         "max": 331500
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9.8,
+        "highway": 6.9
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": null,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1709,7 +1709,7 @@
       "years": "2001-2007",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "CVT",
         "automatic"
@@ -1719,12 +1719,12 @@
         "max": 655000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 9,
+        "highway": 6.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 3,
       "reliability": 4.5,
       "typical_issues": [
         "Расход масла на двигателях ZZ",
@@ -1747,7 +1747,7 @@
       "years": "1994-1998",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "manual",
         "automatic"
@@ -1757,12 +1757,12 @@
         "max": 280000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10.8,
+        "highway": 7.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 155,
+      "suspension_comfort": 5,
+      "parts_availability": 2,
       "reliability": 4.2,
       "typical_issues": [
         "Коррозия порогов и арок",
@@ -1785,7 +1785,7 @@
       "years": "1998-2003",
       "body": "sedan",
       "drive": "AWD",
-      "seats": null,
+      "seats": 5,
       "transmissions": [
         "automatic"
       ],
@@ -1794,12 +1794,12 @@
         "max": 447000
       },
       "fuel_l_per_100km": {
-        "city": null,
-        "highway": null
+        "city": 10.8,
+        "highway": 7.4
       },
-      "ground_clearance_mm": null,
-      "suspension_comfort": null,
-      "parts_availability": null,
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 5,
+      "parts_availability": 2,
       "reliability": 4.3,
       "typical_issues": [
         "Коррозия порогов и арок",
