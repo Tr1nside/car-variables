@@ -1,7 +1,7 @@
 import { recommend } from "./matcher.js";
 import { createTournament } from "./tournament.js";
 
-const TOURNAMENT_SIZE = 8;
+const RESULT_SIZE = 3;
 const ADVANCE_DELAY_MS = 280;
 
 const root = document.querySelector("#app");
@@ -94,7 +94,7 @@ function goBack() {
 }
 
 function finishSurvey() {
-  state.candidates = recommend(state.models, state.answers, TOURNAMENT_SIZE);
+  state.candidates = recommend(state.models, state.answers, RESULT_SIZE);
   state.view = "results";
   render();
 }
