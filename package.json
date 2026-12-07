@@ -1,0 +1,12 @@
+{
+  "name": "car-variables",
+  "version": "0.1.0",
+  "description": "Подбор старой японской машины по короткому опросу",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/matcher.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
