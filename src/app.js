@@ -2,7 +2,7 @@ import { recommend } from "./matcher.js";
 import { createTournament } from "./tournament.js";
 
 const RESULT_SIZE = 3;
-const ADVANCE_DELAY_MS = 280;
+const ADVANCE_DELAY_MS = 500;
 
 const root = document.querySelector("#app");
 

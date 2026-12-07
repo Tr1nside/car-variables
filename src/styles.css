@@ -113,6 +113,13 @@ body {
 .option.selected {
   border-color: var(--accent);
   background: #0c4a6e;
+  animation: pick 0.35s ease;
+}
+
+@keyframes pick {
+  50% {
+    transform: scale(1.04);
+  }
 }
 
 .btn {
