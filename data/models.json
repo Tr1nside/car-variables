@@ -42,7 +42,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/chevrolet-aveo-2002-2008/1.png",
+        "data/photos/chevrolet-aveo-2002-2008/2.png",
+        "data/photos/chevrolet-aveo-2002-2008/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -80,7 +84,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/chevrolet-aveo-2006-2011/1.jpg",
+        "data/photos/chevrolet-aveo-2006-2011/2.jpg",
+        "data/photos/chevrolet-aveo-2006-2011/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -116,7 +124,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/chevrolet-lanos-1997-2008/1.jpg",
+        "data/photos/chevrolet-lanos-1997-2008/2.jpg",
+        "data/photos/chevrolet-lanos-1997-2008/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -152,7 +164,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/daewoo-nexia-1995-2008/1.jpg",
+        "data/photos/daewoo-nexia-1995-2008/2.jpg",
+        "data/photos/daewoo-nexia-1995-2008/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -187,7 +203,10 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/daewoo-nexia-2008-2016/1.jpg",
+        "data/photos/daewoo-nexia-2008-2016/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -224,7 +243,10 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/honda-civic-1991-1995/1.jpg",
+        "data/photos/honda-civic-1991-1995/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -262,7 +284,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/honda-civic-1995-2000/1.jpg",
+        "data/photos/honda-civic-1995-2000/2.jpg",
+        "data/photos/honda-civic-1995-2000/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -301,7 +327,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/honda-fit-2001-2007/1.jpg",
+        "data/photos/honda-fit-2001-2007/2.jpg",
+        "data/photos/honda-fit-2001-2007/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -339,7 +369,10 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/hyundai-accent-1999-2005/1.jpg",
+        "data/photos/hyundai-accent-1999-2005/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -379,7 +412,10 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/hyundai-accent-2006-2011/1.jpg",
+        "data/photos/hyundai-accent-2006-2011/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -417,7 +453,10 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/kia-spectra-2000-2004/1.jpg",
+        "data/photos/kia-spectra-2000-2004/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -455,7 +494,11 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/kia-spectra-2004-2011/1.jpg",
+        "data/photos/kia-spectra-2004-2011/2.jpg",
+        "data/photos/kia-spectra-2004-2011/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -491,7 +534,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2105-1980-2010/1.jpg",
+        "data/photos/lada-2105-1980-2010/2.jpg",
+        "data/photos/lada-2105-1980-2010/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -527,7 +574,10 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2107-1982-2012/1.jpg",
+        "data/photos/lada-2107-1982-2012/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -563,7 +613,10 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2109-1987-2004/1.jpg",
+        "data/photos/lada-2109-1987-2004/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -600,7 +653,10 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2110-1996-2009/1.jpg",
+        "data/photos/lada-2110-1996-2009/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -637,7 +693,9 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2112-1998-2008/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -673,7 +731,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2114-2001-2013/1.jpg",
+        "data/photos/lada-2114-2001-2013/2.jpg",
+        "data/photos/lada-2114-2001-2013/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -709,7 +771,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-2115-1997-2012/1.jpg",
+        "data/photos/lada-2115-1997-2012/2.jpg",
+        "data/photos/lada-2115-1997-2012/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -748,7 +814,9 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-kalina-2004-2013/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -786,7 +854,9 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/lada-priora-2007-2018/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -824,7 +894,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/mitsubishi-lancer-1992-1995/1.jpg",
+        "data/photos/mitsubishi-lancer-1992-1995/2.jpg",
+        "data/photos/mitsubishi-lancer-1992-1995/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -902,7 +976,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/mitsubishi-lancer-2000-2007/1.jpg",
+        "data/photos/mitsubishi-lancer-2000-2007/2.jpg",
+        "data/photos/mitsubishi-lancer-2000-2007/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -976,7 +1054,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/mitsubishi-mirage-1995-2000/1.jpg",
+        "data/photos/mitsubishi-mirage-1995-2000/2.jpg",
+        "data/photos/mitsubishi-mirage-1995-2000/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1015,7 +1097,11 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-note-2005-2012/1.jpg",
+        "data/photos/nissan-note-2005-2012/2.jpg",
+        "data/photos/nissan-note-2005-2012/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1052,7 +1138,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-pulsar-1990-1995/1.jpg",
+        "data/photos/nissan-pulsar-1990-1995/2.jpg",
+        "data/photos/nissan-pulsar-1990-1995/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1089,7 +1179,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-pulsar-1995-2000/1.jpg",
+        "data/photos/nissan-pulsar-1995-2000/2.jpg",
+        "data/photos/nissan-pulsar-1995-2000/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1126,7 +1220,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-sunny-1990-1994/1.jpg",
+        "data/photos/nissan-sunny-1990-1994/2.jpg",
+        "data/photos/nissan-sunny-1990-1994/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1164,7 +1262,11 @@
         "city"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-sunny-1995-2000/1.jpg",
+        "data/photos/nissan-sunny-1995-2000/2.jpg",
+        "data/photos/nissan-sunny-1995-2000/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1203,7 +1305,10 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-wingroad-1999-2005/1.jpg",
+        "data/photos/nissan-wingroad-1999-2005/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1241,7 +1346,10 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/nissan-wingroad-2005-2012/1.jpg",
+        "data/photos/nissan-wingroad-2005-2012/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1278,7 +1386,9 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/renault-logan-2004-2009/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1316,7 +1426,9 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/renault-logan-2009-2014/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1392,7 +1504,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-carina-1992-1996/1.jpg",
+        "data/photos/toyota-carina-1992-1996/2.jpg",
+        "data/photos/toyota-carina-1992-1996/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1430,7 +1546,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-carina-1996-2002/1.jpg",
+        "data/photos/toyota-carina-1996-2002/2.jpg",
+        "data/photos/toyota-carina-1996-2002/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1469,7 +1589,10 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corolla-fielder-2000-2006/1.jpg",
+        "data/photos/toyota-corolla-fielder-2000-2006/2.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1507,7 +1630,9 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corolla-runx-2001-2006/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1545,7 +1670,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corolla-1991-1995/1.jpg",
+        "data/photos/toyota-corolla-1991-1995/2.jpg",
+        "data/photos/toyota-corolla-1991-1995/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1583,7 +1712,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corolla-1995-2000/1.jpg",
+        "data/photos/toyota-corolla-1995-2000/2.jpg",
+        "data/photos/toyota-corolla-1995-2000/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1622,7 +1755,11 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corolla-2000-2006/1.jpg",
+        "data/photos/toyota-corolla-2000-2006/2.jpg",
+        "data/photos/toyota-corolla-2000-2006/3.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1660,7 +1797,9 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-corona-1992-1996/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1736,7 +1875,9 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-premio-2001-2007/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     },
     {
@@ -1811,7 +1952,9 @@
         "family"
       ],
       "first_car_friendly": false,
-      "photos": [],
+      "photos": [
+        "data/photos/toyota-vista-1998-2003/1.jpg"
+      ],
       "source": "car-comparison-FastBuild"
     }
   ]
