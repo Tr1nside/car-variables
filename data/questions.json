@@ -1,0 +1,74 @@
+{
+  "questions": [
+    {
+      "id": "budget",
+      "text": "Какой у тебя бюджет?",
+      "options": [
+        { "value": 200000, "label": "до 200 тыс. ₽" },
+        { "value": 300000, "label": "до 300 тыс. ₽" },
+        { "value": 500000, "label": "до 500 тыс. ₽" }
+      ]
+    },
+    {
+      "id": "city_share",
+      "text": "Где ты будешь ездить чаще всего?",
+      "options": [
+        { "value": "city", "label": "в основном по городу" },
+        { "value": "mixed", "label": "и по городу, и по трассе" },
+        { "value": "highway", "label": "в основном по трассе" }
+      ]
+    },
+    {
+      "id": "road",
+      "text": "Какие дороги тебе обычно попадаются?",
+      "options": [
+        { "value": "smooth", "label": "ровный асфальт" },
+        { "value": "rough", "label": "ямы, бывают грунтовки" },
+        { "value": "offroad", "label": "плохие дороги и бездорожье, нужен большой клиренс" }
+      ]
+    },
+    {
+      "id": "drive",
+      "text": "Нужен ли полный привод?",
+      "options": [
+        { "value": "awd", "label": "да, обязательно" },
+        { "value": "any", "label": "не важно" }
+      ]
+    },
+    {
+      "id": "transmission",
+      "text": "Какую коробку передач хочешь?",
+      "options": [
+        { "value": "automatic", "label": "автомат (включая вариатор)" },
+        { "value": "manual", "label": "механика" },
+        { "value": "any", "label": "без разницы" }
+      ]
+    },
+    {
+      "id": "fuel",
+      "text": "Какой расход в городе тебя устроит?",
+      "options": [
+        { "value": 7, "label": "до 7 л/100 км" },
+        { "value": 9, "label": "до 9 л/100 км" },
+        { "value": 99, "label": "не важно" }
+      ]
+    },
+    {
+      "id": "purpose",
+      "text": "Для чего нужна машина?",
+      "options": [
+        { "value": "personal", "label": "для себя, просто ездить" },
+        { "value": "family", "label": "для семьи" },
+        { "value": "first", "label": "первая машина" }
+      ]
+    },
+    {
+      "id": "priority",
+      "text": "Что для тебя важнее?",
+      "options": [
+        { "value": "reliability", "label": "надёжность" },
+        { "value": "parts", "label": "дешёвые и доступные запчасти" }
+      ]
+    }
+  ]
+}
