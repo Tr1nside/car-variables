@@ -1956,6 +1956,571 @@
         "data/photos/toyota-vista-1998-2003/1.jpg"
       ],
       "source": "car-comparison-FastBuild"
+    },
+    {
+      "id": "toyota-corona-t190-1992-1996-awd-at",
+      "brand": "Toyota",
+      "model": "Corona",
+      "generation": "T190",
+      "years": "1992-1996",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 150000,
+        "max": 250000
+      },
+      "fuel_l_per_100km": {
+        "city": 11.5,
+        "highway": 8.0
+      },
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
+      "reliability": 4,
+      "typical_issues": [
+        "коррозия порогов и арок",
+        "течи сальников",
+        "редкие кузовные детали на 4WD",
+        "усталость проводки"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "highway"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/corona_t190_awd/1.jpg"
+      ],
+      "source": "toyota-club"
+    },
+    {
+      "id": "toyota-corona-t190-1992-1996-fwd-at",
+      "brand": "Toyota",
+      "model": "Corona",
+      "generation": "T190",
+      "years": "1992-1996",
+      "body": "sedan",
+      "drive": "FWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 150000,
+        "max": 250000
+      },
+      "fuel_l_per_100km": {
+        "city": 10.0,
+        "highway": 7.0
+      },
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
+      "reliability": 4,
+      "typical_issues": [
+        "коррозия кузова",
+        "масложор на старых 3S-FE/4S-FE",
+        "люфт рулевой рейки"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "highway"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/corona_t190_fwd/1.jpg"
+      ],
+      "source": "toyota-club"
+    },
+    {
+      "id": "lada-niva-2121-1977-2026-awd-mt",
+      "brand": "Lada",
+      "model": "Niva",
+      "generation": "2121",
+      "years": "1977-2026",
+      "body": "suv",
+      "drive": "AWD",
+      "seats": 4,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 150000,
+        "max": 220000
+      },
+      "fuel_l_per_100km": {
+        "city": 12.5,
+        "highway": 9.5
+      },
+      "ground_clearance_mm": 220,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
+      "reliability": 2,
+      "typical_issues": [
+        "быстрая коррозия",
+        "вибрации и вой раздатки",
+        "течи трансмиссии",
+        "электрика",
+        "перегрев"
+      ],
+      "usage": [
+        "mixed"
+      ],
+      "first_car_friendly": false,
+      "photos": [
+        "data/photos/niva_2121/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "lada-niva-2131-1995-2021-awd-mt",
+      "brand": "Lada",
+      "model": "Niva",
+      "generation": "2131",
+      "years": "1995-2021",
+      "body": "suv",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 200000,
+        "max": 300000
+      },
+      "fuel_l_per_100km": {
+        "city": 13.0,
+        "highway": 10.0
+      },
+      "ground_clearance_mm": 205,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
+      "reliability": 2,
+      "typical_issues": [
+        "коррозия кузова и стыка крыши",
+        "слабый на скручивание кузов",
+        "вой раздатки",
+        "течи сальников"
+      ],
+      "usage": [
+        "mixed",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [
+        "data/photos/niva_2131/1.jpg"
+      ],
+      "source": "draft"
+    },
+    {
+      "id": "chevrolet-niva-2002-2020-awd-mt",
+      "brand": "Chevrolet",
+      "model": "Niva",
+      "generation": "1 gen",
+      "years": "2002-2020",
+      "body": "suv",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 220000,
+        "max": 320000
+      },
+      "fuel_l_per_100km": {
+        "city": 13.5,
+        "highway": 10.0
+      },
+      "ground_clearance_mm": 200,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
+      "reliability": 3,
+      "typical_issues": [
+        "слабый мотор на трассе",
+        "течи сальников и прокладок",
+        "шум раздатки",
+        "коррозия порогов"
+      ],
+      "usage": [
+        "mixed",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/chevy_niva/1.jpg"
+      ],
+      "source": "draft"
+    },
+    {
+      "id": "toyota-sprinter-carib-e110-1995-2002-awd-at",
+      "brand": "Toyota",
+      "model": "Sprinter Carib",
+      "generation": "E110",
+      "years": "1995-2002",
+      "body": "wagon",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 200000,
+        "max": 300000
+      },
+      "fuel_l_per_100km": {
+        "city": 10.5,
+        "highway": 7.5
+      },
+      "ground_clearance_mm": 165,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
+      "reliability": 4,
+      "typical_issues": [
+        "гнилые задние арки и стаканы",
+        "масложор 4A-FE/7A-FE",
+        "износ заднего редуктора"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/carib_e110/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "honda-cr-v-rd1-1995-2001-awd-at",
+      "brand": "Honda",
+      "model": "CR-V",
+      "generation": "RD1",
+      "years": "1995-2001",
+      "body": "suv",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 350000,
+        "max": 500000
+      },
+      "fuel_l_per_100km": {
+        "city": 12.5,
+        "highway": 9.0
+      },
+      "ground_clearance_mm": 205,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
+      "reliability": 4,
+      "typical_issues": [
+        "коррозия задних арок",
+        "пинки АКПП",
+        "стук рулевой рейки",
+        "износ задних ушастых сайлентблоков"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "highway",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/crv_rd1/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "subaru-legacy-bh-bp-1998-2009-awd-at",
+      "brand": "Subaru",
+      "model": "Legacy",
+      "generation": "3-4 gen (BE/BH, BL/BP)",
+      "years": "1998-2009",
+      "body": "sedan",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 370000,
+        "max": 500000
+      },
+      "fuel_l_per_100km": {
+        "city": 12.5,
+        "highway": 8.5
+      },
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
+      "reliability": 3,
+      "typical_issues": [
+        "стук 4-го цилиндра EJ",
+        "течи прокладок ГБЦ и клапанных крышек",
+        "дорогое обслуживание ГРМ",
+        "рулевая рейка"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "highway"
+      ],
+      "first_car_friendly": false,
+      "photos": [
+        "data/photos/legacy_3_4/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "subaru-forester-sf-1997-2002-awd-at",
+      "brand": "Subaru",
+      "model": "Forester",
+      "generation": "SF (1 gen)",
+      "years": "1997-2002",
+      "body": "suv",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 400000,
+        "max": 500000
+      },
+      "fuel_l_per_100km": {
+        "city": 13.0,
+        "highway": 9.0
+      },
+      "ground_clearance_mm": 190,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
+      "reliability": 3,
+      "typical_issues": [
+        "коррозия задних стаканов",
+        "перегрев и течи EJ-моторов",
+        "износ вискомуфты/соленоида C",
+        "возрастные шланги"
+      ],
+      "usage": [
+        "mixed",
+        "highway",
+        "family"
+      ],
+      "first_car_friendly": false,
+      "photos": [
+        "data/photos/forester_sf/1.jpg"
+      ],
+      "source": "carsized"
+    },
+    {
+      "id": "toyota-caldina-t190-1992-2002-awd-at",
+      "brand": "Toyota",
+      "model": "Caldina",
+      "generation": "T190",
+      "years": "1992-2002",
+      "body": "wagon",
+      "drive": "AWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 320000,
+        "max": 400000
+      },
+      "fuel_l_per_100km": {
+        "city": 11.5,
+        "highway": 8.0
+      },
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 4,
+      "reliability": 4,
+      "typical_issues": [
+        "коррозия порогов и арок",
+        "уставшие рессорные/пружинные задние стойки",
+        "течи сальников",
+        "масложор"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/caldina_t190_awd/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "toyota-caldina-t190-1992-2002-fwd-at",
+      "brand": "Toyota",
+      "model": "Caldina",
+      "generation": "T190",
+      "years": "1992-2002",
+      "body": "wagon",
+      "drive": "FWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 230000,
+        "max": 400000
+      },
+      "fuel_l_per_100km": {
+        "city": 10.0,
+        "highway": 7.0
+      },
+      "ground_clearance_mm": 160,
+      "suspension_comfort": 4,
+      "parts_availability": 5,
+      "reliability": 4,
+      "typical_issues": [
+        "коррозия кузова",
+        "износ передней подвески от перегруза",
+        "масложор старых моторов"
+      ],
+      "usage": [
+        "city",
+        "mixed",
+        "family"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/caldina_t190_fwd/1.jpg"
+      ],
+      "source": "wikipedia"
+    },
+    {
+      "id": "daewoo-matiz-m150-2000-2015-fwd-mt",
+      "brand": "Daewoo",
+      "model": "Matiz",
+      "generation": "M150",
+      "years": "2000-2015",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": 5,
+      "transmissions": [
+        "manual"
+      ],
+      "price_rub": {
+        "min": 120000,
+        "max": 190000
+      },
+      "fuel_l_per_100km": {
+        "city": 7.5,
+        "highway": 5.5
+      },
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 2,
+      "parts_availability": 5,
+      "reliability": 3,
+      "typical_issues": [
+        "сквозная коррозия дверей и порогов",
+        "слабый генератор",
+        "быстрый износ мелкой подвески",
+        "нет безопасности"
+      ],
+      "usage": [
+        "city"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/matiz_m150/1.jpg"
+      ],
+      "source": "draft"
+    },
+    {
+      "id": "mazda-familia-bj-y11-1998-2004-fwd-at",
+      "brand": "Mazda",
+      "model": "Familia",
+      "generation": "BJ / Y11",
+      "years": "1998-2004",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 180000,
+        "max": 250000
+      },
+      "fuel_l_per_100km": {
+        "city": 10.0,
+        "highway": 7.0
+      },
+      "ground_clearance_mm": 150,
+      "suspension_comfort": 3,
+      "parts_availability": 4,
+      "reliability": 3,
+      "typical_issues": [
+        "сильная коррозия арок и днища",
+        "пинки АКПП FN4A-EL",
+        "плавающие обороты ХХ",
+        "катушки зажигания"
+      ],
+      "usage": [
+        "city",
+        "mixed"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/familia_bj_y11/1.jpg"
+      ],
+      "source": "draft"
+    },
+    {
+      "id": "toyota-vitz-xp10-1999-2005-fwd-at",
+      "brand": "Toyota",
+      "model": "Vitz",
+      "generation": "XP10",
+      "years": "1999-2005",
+      "body": "hatchback",
+      "drive": "FWD",
+      "seats": 5,
+      "transmissions": [
+        "automatic"
+      ],
+      "price_rub": {
+        "min": 240000,
+        "max": 330000
+      },
+      "fuel_l_per_100km": {
+        "city": 7.5,
+        "highway": 5.5
+      },
+      "ground_clearance_mm": 145,
+      "suspension_comfort": 3,
+      "parts_availability": 5,
+      "reliability": 5,
+      "typical_issues": [
+        "коррозия порогов",
+        "растяжение цепи ГРМ на 1SZ-FE",
+        "шумная и жестковатая подвеска",
+        "слабая печка в морозы"
+      ],
+      "usage": [
+        "city",
+        "mixed"
+      ],
+      "first_car_friendly": true,
+      "photos": [
+        "data/photos/vitz_xp10/1.jpg"
+      ],
+      "source": "draft"
     }
   ]
 }
