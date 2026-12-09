@@ -1994,7 +1994,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/corona_t190_awd/1.jpg"
+        "data/photos/corona_t190_awd/1.jpg",
+        "data/photos/corona_t190_awd/2.jpg"
       ],
       "source": "toyota-club"
     },
@@ -2034,7 +2035,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/corona_t190_fwd/1.jpg"
+        "data/photos/corona_t190_fwd/1.jpg",
+        "data/photos/corona_t190_fwd/2.jpg"
       ],
       "source": "toyota-club"
     },
@@ -2074,7 +2076,9 @@
       ],
       "first_car_friendly": false,
       "photos": [
-        "data/photos/niva_2121/1.jpg"
+        "data/photos/niva_2121/1.jpg",
+        "data/photos/niva_2121/2.jpg",
+        "data/photos/niva_2121/3.jpg"
       ],
       "source": "wikipedia"
     },
@@ -2114,7 +2118,8 @@
       ],
       "first_car_friendly": false,
       "photos": [
-        "data/photos/niva_2131/1.jpg"
+        "data/photos/niva_2131/1.jpg",
+        "data/photos/niva_2131/2.jpg"
       ],
       "source": "draft"
     },
@@ -2154,7 +2159,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/chevy_niva/1.jpg"
+        "data/photos/chevy_niva/1.jpg",
+        "data/photos/chevy_niva/2.jpg"
       ],
       "source": "draft"
     },
@@ -2193,9 +2199,7 @@
         "family"
       ],
       "first_car_friendly": true,
-      "photos": [
-        "data/photos/carib_e110/1.jpg"
-      ],
+      "photos": [],
       "source": "wikipedia"
     },
     {
@@ -2236,7 +2240,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/crv_rd1/1.jpg"
+        "data/photos/crv_rd1/1.jpg",
+        "data/photos/crv_rd1/2.jpg"
       ],
       "source": "wikipedia"
     },
@@ -2277,7 +2282,8 @@
       ],
       "first_car_friendly": false,
       "photos": [
-        "data/photos/legacy_3_4/1.jpg"
+        "data/photos/legacy_3_4/1.jpg",
+        "data/photos/legacy_3_4/2.jpg"
       ],
       "source": "wikipedia"
     },
@@ -2318,7 +2324,8 @@
       ],
       "first_car_friendly": false,
       "photos": [
-        "data/photos/forester_sf/1.jpg"
+        "data/photos/forester_sf/1.jpg",
+        "data/photos/forester_sf/2.jpg"
       ],
       "source": "carsized"
     },
@@ -2359,7 +2366,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/caldina_t190_awd/1.jpg"
+        "data/photos/caldina_t190_awd/1.jpg",
+        "data/photos/caldina_t190_awd/2.jpg"
       ],
       "source": "wikipedia"
     },
@@ -2399,7 +2407,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/caldina_t190_fwd/1.jpg"
+        "data/photos/caldina_t190_fwd/1.jpg",
+        "data/photos/caldina_t190_fwd/2.jpg"
       ],
       "source": "wikipedia"
     },
@@ -2438,7 +2447,8 @@
       ],
       "first_car_friendly": true,
       "photos": [
-        "data/photos/matiz_m150/1.jpg"
+        "data/photos/matiz_m150/1.jpg",
+        "data/photos/matiz_m150/2.jpg"
       ],
       "source": "draft"
     },
@@ -2477,9 +2487,7 @@
         "mixed"
       ],
       "first_car_friendly": true,
-      "photos": [
-        "data/photos/familia_bj_y11/1.jpg"
-      ],
+      "photos": [],
       "source": "draft"
     },
     {
